@@ -47,7 +47,7 @@
     'm.k': 'Mobil oyunlar', 'm.lead': 'Otobüste, sırada, uyumadan önceki son on dakikada oynanan kısa bulmacalar. Aynı stüdyo, daha küçük ekran.',
     'm.ol.sub': 'Kelime Merdiveni', 'm.ol.genre': 'Kelime bulmacası',
     'm.ol.p': 'Her adımda tek bir harfi değiştirerek bir kelimeden ötekine git — her adım gerçek bir kelime olmalı. KAR → KUR → KUŞ. Kolay başlar; birkaç bölüm sonra kendini doğru kelimeyi ararken bulursun.',
-    'm.ol.f1': '10 dil, her birinin kendi kelime listesi', 'm.ol.f2': 'Binlerce seviye ve günlük bulmaca', 'm.ol.f3': 'Bir kelimeye dokun, anlamını gör',
+    'm.ol.f1': '10 dil, her birinin kendi kelime listesi', 'm.ol.f2': 'Binlerce seviye, bölüm bölüm zorlaşan merdivenler', 'm.ol.f3': 'Bir kelimeye dokun, anlamını gör',
     'm.more': 'Oyun hakkında', 'm.privacy': 'Gizlilik', 'm.terms': 'Koşullar', 'm.support': 'Destek',
   };
   const CUE_TR = ['“Ellerini kaldır. Yavaşça geri çekil.”', '“Ağaçlara koş — hemen!”', '“Diz çök. Dalyan’ı ara. İşin bittiğini söyle.”'];
